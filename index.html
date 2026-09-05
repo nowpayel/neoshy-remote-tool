@@ -701,22 +701,54 @@
 
       <div class="badge">
         <span style="width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;"></span>
-        Windows · ADB · Fastboot · Scrcpy
+        Windows · New UI · ADB · Fastboot · Scrcpy
       </div>
       <h1>All-in-one Android<br><span class="highlight">Remote & Flash Toolkit</span></h1>
       <p>
         NeoShy Remote Tool brings ADB, Fastboot, Xiaomi firmware flash, Samsung Odin/Heimdall,
-        Payload.bin dump, and high-quality Scrcpy mirroring into a single modern dark UI.
+        Payload.bin dump, and high-quality Scrcpy mirroring into a single modern dark UI —
+        now with a redesigned sidebar layout and live Command Log.
       </p>
       <div class="hero-cta">
-        <a href="https://github.com/nowpayel/tool/releases/download/tool/Neoshy.Remote.Tool.Setup.exe" class="btn btn-primary" download>
+        <a href="https://github.com/nowpayel/tool/releases/download/neoshytool/NeoShy_Remote_Tool_Setup_v1.0.1.exe" class="btn btn-primary" download>
           <i class="fa-solid fa-download"></i>
-          Download for Windows
+          Download v1.0.1 (New UI)
+        </a>
+        <a href="https://github.com/nowpayel/tool/releases/download/tool/Neoshy.Remote.Tool.Setup.exe" class="btn btn-ghost" download>
+          <i class="fa-solid fa-clock-rotate-left"></i>
+          Previous Version
         </a>
       </div>
       <img src="assets/main-ui.png" alt="NeoShy Remote Tool main interface" class="hero-shot" onclick="openLightbox(this.src)" />
     </div>
   </header>
+
+  <!-- WHAT'S NEW -->
+  <section id="whats-new" style="padding-top: 20px; padding-bottom: 40px;">
+    <div class="container">
+      <div class="section-title">
+        <h2>What’s New</h2>
+        <p>Major interface update for faster workflow and clearer feedback.</p>
+      </div>
+      <div class="features" style="max-width: 900px; margin: 0 auto;">
+        <div class="feature-card">
+          <div class="feature-icon" style="background: rgba(0, 217, 255, 0.15); color: var(--accent);"><i class="fa-solid fa-table-columns"></i></div>
+          <h3>New Sidebar Layout</h3>
+          <p>Device Status, Command Tools tabs (ADB / Fastboot / Xiaomi / Samsung), and quick actions are now organized in a clean left sidebar.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" style="background: rgba(34, 197, 94, 0.15); color: var(--green);"><i class="fa-solid fa-terminal"></i></div>
+          <h3>Live Command Log</h3>
+          <p>Real-time output on the right panel. See every command result instantly, with Cancel & Clear Log controls always visible.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" style="background: rgba(168, 85, 247, 0.15); color: var(--purple);"><i class="fa-solid fa-mobile-screen-button"></i></div>
+          <h3>Improved Mirroring Controls</h3>
+          <p>Floating control panel while screen mirroring — Power, Restart, Notifications, Clipboard, Screenshot, Push File, and more.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- FEATURES -->
   <section id="features">
@@ -729,12 +761,12 @@
         <div class="feature-card">
           <div class="feature-icon icon-adb"><i class="fa-solid fa-bolt"></i></div>
           <h3>ADB Commands</h3>
-          <p>Start/Kill server, reboot (system / recovery / fastboot), sideload ZIP, install APK, clipboard PC↔Phone, About Phone, Developer Options.</p>
+          <p>Start / Kill Server, Start Mirroring, reboot (system / recovery / fastboot), Enter Sideload Mode, ADB Sideload File (.zip).</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon icon-fb"><i class="fa-solid fa-wrench"></i></div>
           <h3>Fastboot Panel</h3>
-          <p>Flash boot/recovery/init_boot, temporary boot, slot A/B switch, disable DM-Verity & VBMeta, format data, getvar all, product info.</p>
+          <p>Reboot modes, Check UBL, Product info, Getvar All, Flash Recovery / Boot / Init Boot, Boot (Temp), Slot A/B switch.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon icon-mi"><i class="fa-solid fa-mobile-screen"></i></div>
@@ -754,7 +786,7 @@
         <div class="feature-card">
           <div class="feature-icon icon-mirror"><i class="fa-solid fa-desktop"></i></div>
           <h3>Scrcpy Mirroring</h3>
-          <p>High-quality screen mirror with bitrate & FPS controls, quality presets, no-audio / low-res / safe-mode fixes, floating control panel, clipboard sync.</p>
+          <p>One-click Start Mirroring from ADB tab, plus floating control panel for Power, Restart, Notifications, Clipboard, Screenshot, and Push File.</p>
         </div>
       </div>
 
@@ -773,8 +805,15 @@
     <div class="container">
       <div class="section-title">
         <h2>Interface Preview</h2>
-        <p>Clean dark theme designed for long flashing sessions and daily ADB work.</p>
+        <p>New redesigned UI with sidebar navigation and live Command Log — clean dark theme for long sessions.</p>
       </div>
+
+      <div class="full-shot" style="margin-bottom: 28px;">
+        <img src="assets/main-ui.png" alt="NeoShy Remote Tool main interface — sidebar + Command Log" onclick="openLightbox(this.src)" />
+      </div>
+      <p style="text-align:center;color:var(--text-muted);font-size:0.85rem;margin-bottom:36px;">
+        Main window — Device Status, Command Tools tabs, and real-time Command Log side by side.
+      </p>
 
       <div class="showcase-grid">
         <div class="shot-card">
@@ -783,7 +822,7 @@
           </div>
           <div class="caption">
             <h3>ADB Commands</h3>
-            <p>Server control, reboot modes, sideload, APK install, clipboard sync.</p>
+            <p>Start / Kill Server, Start Mirroring, reboot modes, sideload ZIP, and more.</p>
           </div>
         </div>
         <div class="shot-card">
@@ -792,7 +831,7 @@
           </div>
           <div class="caption">
             <h3>Fastboot Tools</h3>
-            <p>Flash partitions, slot management, DM-Verity / VBMeta disable, format data.</p>
+            <p>Reboot modes, flash recovery / boot / init_boot, slot A/B control, getvar all.</p>
           </div>
         </div>
         <div class="shot-card">
@@ -822,22 +861,13 @@
             <p>Extract partition images from OTA payload.bin or firmware ZIP.</p>
           </div>
         </div>
-        <div class="shot-card">
-          <div class="img-wrap">
-            <img src="assets/scrcpy-settings.png" alt="Scrcpy quality settings" onclick="openLightbox(this.src)" />
-          </div>
-          <div class="caption">
-            <h3>Scrcpy Quality & Fixes</h3>
-            <p>Bitrate, FPS, and one-click presets for problematic devices.</p>
-          </div>
-        </div>
       </div>
 
-      <div class="full-shot">
+      <div class="full-shot" style="margin-top: 28px;">
         <img src="assets/mirror-controls.png" alt="Scrcpy floating control panel" onclick="openLightbox(this.src)" />
       </div>
       <p style="text-align:center;color:var(--text-muted);font-size:0.82rem;margin-top:12px;">
-        Floating control panel while mirroring — Power, Volume, clipboard, APK install, quality on the fly.
+        Floating control panel while mirroring — Power, Restart, Notifications, Clipboard, Screenshot, Push File & more.
       </p>
     </div>
   </section>
@@ -893,13 +923,20 @@
         <p>
           Free for personal use. Windows 10/11. Requires a USB cable and ADB/USB debugging enabled on the device.
         </p>
-        <div class="cta-btns">
-          <a href="https://github.com/nowpayel/tool/releases/download/tool/Neoshy.Remote.Tool.Setup.exe" class="btn btn-primary" download>
+        <div class="cta-btns" style="display:flex; flex-wrap:wrap; gap:12px; justify-content:center;">
+          <a href="https://github.com/nowpayel/tool/releases/download/neoshytool/NeoShy_Remote_Tool_Setup_v1.0.1.exe" class="btn btn-primary" download>
             <i class="fa-solid fa-download"></i>
-            Download Latest Release
+            Download v1.0.1 (New UI)
+          </a>
+          <a href="https://github.com/nowpayel/tool/releases/download/tool/Neoshy.Remote.Tool.Setup.exe" class="btn btn-ghost" download>
+            <i class="fa-solid fa-clock-rotate-left"></i>
+            Previous Version
           </a>
         </div>
-        <p style="margin-top:22px;font-size:0.78rem;color:var(--text-muted);">
+        <p style="margin-top:18px;font-size:0.82rem;color:var(--text-muted);">
+          v1.0.1 includes the redesigned sidebar + live Command Log interface.
+        </p>
+        <p style="margin-top:12px;font-size:0.78rem;color:var(--text-muted);">
           ⚠️ Flashing firmware or partitions can brick devices. Always double-check model, slot, and image files. Use at your own risk.
         </p>
       </div>
